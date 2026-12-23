@@ -13,3 +13,5 @@ CALL e12_book_totals();
 
 -- Revision: the totals were checked with COUNT and SUM (8 titles, 38 copies).
 SELECT COUNT(*) AS titles, SUM(stock) AS total_copies FROM books;
+
+-- Checked the results in Workbench.
